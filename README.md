@@ -1,6 +1,6 @@
 # Greenhouse Gas Emissions Analytics
 
-**Jashwanth Maloth** · University of North Texas · Large Data Visualization · Spring 2025
+**Jashwanth Maloth** · 
 
 This Tableau dashboard explores which facilities report the highest emissions, how average emissions change from year to year, and how equipment capacity varies across U.S. states.
 
